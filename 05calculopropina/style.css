@@ -1,0 +1,155 @@
+/* BODY */
+/* Define la fuente principal para todo el body, priorizando 'Segoe UI' y otras sans-serif */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* Fondo degradado diagonal (135 grados) de púrpura (#6a11cb) a azul (#2575fc) */
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  /* Usa flexbox para centrar el contenido en ambos ejes (horizontal y vertical) */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Altura igual a la altura total de la ventana del navegador */
+  height: 100vh;
+  /* Elimina el margen por defecto que tiene el body */
+  margin: 0;
+  /* Color base de texto gris oscuro */
+  color: #333;
+}
+
+/* CONTAINER */
+/* Caja blanca donde va el contenido principal */
+.container {
+  /* Fondo blanco para contraste con el fondo */
+  background: white;
+  /* Espaciado interno: 40px arriba/abajo, 35px izquierda/derecha */
+  padding: 40px 35px;
+  /* Bordes redondeados para suavizar esquinas */
+  border-radius: 12px;
+  /* Sombra difusa para dar profundidad y que parezca elevada */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  /* Ancho fijo de la caja */
+  width: 320px;
+  /* Centra el texto dentro del contenedor */
+  text-align: center;
+  /* Transición suave para animaciones sobre transform */
+  transition: transform 0.3s ease;
+}
+
+/* CONTAINER - HOVER */
+/* Cuando el mouse pasa por encima, se eleva la caja */
+.container:hover {
+  /* Mueve la caja 8 píxeles hacia arriba */
+  transform: translateY(-8px);
+}
+
+/* H1 - Título principal */
+/* Título con tamaño grande */
+h1 {
+  font-size: 2.2rem;
+  /* Separación inferior para separar del siguiente contenido */
+  margin-bottom: 25px;
+  /* Color azul */
+  color: #2575fc;
+  /* Negrita */
+  font-weight: 700;
+  /* Espacio entre letras */
+  letter-spacing: 1.2px;
+}
+
+/* LABEL - Etiquetas de inputs */
+/* Muestra cada label como bloque para que ocupe toda la línea */
+label {
+  display: block;
+  /* Alinea texto a la izquierda */
+  text-align: left;
+  /* Negrita moderada */
+  font-weight: 600;
+  /* Margen debajo para separar del input */
+  margin-bottom: 6px;
+  /* Color gris medio */
+  color: #555;
+  /* Tamaño de fuente ligeramente más pequeño que texto normal */
+  font-size: 0.95rem;
+}
+
+/* INPUT - Campos de texto/número */
+/* Input que ocupa todo el ancho del contenedor */
+input {
+  width: 100%;
+  /* Padding interno para que el texto no esté pegado al borde */
+  padding: 12px 14px;
+  /* Margen inferior para separar del siguiente elemento */
+  margin-bottom: 20px;
+  /* Borde sólido azul de 2px */
+  border: 2px solid #2575fc;
+  /* Bordes redondeados para suavizar */
+  border-radius: 8px;
+  /* Tamaño de fuente un poco mayor para legibilidad */
+  font-size: 1.1rem;
+  /* Transición suave para cambios en el borde */
+  transition: border-color 0.3s ease;
+  /* Elimina el contorno predeterminado (outline) al hacer foco */
+  outline: none;
+}
+
+/* INPUT - Cuando recibe foco (usuario clic o tab) */
+input:focus {
+  /* Cambia el color del borde a un púrpura más intenso */
+  border-color: #6a11cb;
+  /* Agrega sombra luminosa púrpura para destacar el input activo */
+  box-shadow: 0 0 8px rgba(106, 17, 203, 0.5);
+}
+
+/* BUTTON - Botón principal */
+/* Botón que ocupa todo el ancho del contenedor */
+button {
+  width: 100%;
+  /* Padding cómodo para clic fácil */
+  padding: 14px;
+  /* Fondo azul brillante */
+  background-color: #2575fc;
+  /* Texto blanco para buen contraste */
+  color: white;
+  /* Texto en negrita */
+  font-weight: 700;
+  /* Tamaño de texto ligeramente grande */
+  font-size: 1.15rem;
+  /* Sin borde visible */
+  border: none;
+  /* Bordes redondeados para botón moderno */
+  border-radius: 10px;
+  /* Cambia el cursor a mano cuando está sobre el botón */
+  cursor: pointer;
+  /* Sombra para dar profundidad */
+  box-shadow: 0 5px 15px rgba(37, 117, 252, 0.5);
+  /* Transiciones suaves para cambios de estilo */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease, opacity 0.3s ease;
+}
+
+/* BUTTON - Hover (cuando el mouse está sobre el botón) */
+button:hover {
+  /* Cambia fondo a púrpura */
+  background-color: #6a11cb;
+  /* Sombra más intensa */
+  box-shadow: 0 8px 20px rgba(106, 17, 203, 0.7);
+  /* Eleva el botón 3px para dar efecto de interacción */
+  transform: translateY(-3px);
+}
+
+/* BUTTON - Cuando el botón está oculto (display:none) */
+/* Cambia la opacidad para transición suave cuando se oculta */
+button[style*="display: none"] {
+  opacity: 0;
+}
+
+/* RESULTADO - Contenedor de resultados */
+.resultado {
+  /* Margen superior para separar del botón */
+  margin-top: 25px;
+  /* Tamaño de texto grande para destacar resultados */
+  font-size: 1.25rem;
+  /* Texto semi-negrita */
+  font-weight: 600;
+  /* Color gris oscuro para legibilidad */
+  color: #333;
+}
